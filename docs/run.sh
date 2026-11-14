@@ -2,18 +2,18 @@
 
 dcdoc io-read \
         --inputs index.js test/test.js \
+      replace \
       dcdoc-parse \
-        --matchers ~/Documents/dcdoc-zone/model/lib/block-short.js ~/Documents/dcdoc-zone/parse/lib/matcher/block/short.js ~/Documents/dcdoc-zone/parse/lib/matcher/section/short/*.js \
-        --matchers ~/Documents/dcdoc-zone/model/lib/block.js ~/Documents/dcdoc-zone/parse/lib/matcher/block/short2.js ~/Documents/dcdoc-zone/parse/lib/matcher/section/line/*.js \
+        --blocks ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/short.js ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/test.js \
         --quick-match docs/quick-match.js \
       --json \
       > docs/template-data.json
 
 dcdoc io-read \
         --inputs index.js test/test.js \
+      replace \
       dcdoc-parse \
-        --matchers ~/Documents/dcdoc-zone/model/lib/block-short.js ~/Documents/dcdoc-zone/parse/lib/matcher/block/short.js ~/Documents/dcdoc-zone/parse/lib/matcher/section/short/*.js \
-        --matchers ~/Documents/dcdoc-zone/model/lib/block.js ~/Documents/dcdoc-zone/parse/lib/matcher/block/short2.js ~/Documents/dcdoc-zone/parse/lib/matcher/section/line/*.js \
+        --blocks ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/short.js ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/test.js \
         --quick-match docs/quick-match.js \
       array-to-tree \
       --json \
@@ -23,14 +23,14 @@ dcdoc io-read \
 
 dcdoc io-read \
         --inputs index.js test/test.js \
+      replace \
       dcdoc-parse \
-        --matchers ~/Documents/dcdoc-zone/model/lib/block-short.js ~/Documents/dcdoc-zone/parse/lib/matcher/block/short.js ~/Documents/dcdoc-zone/parse/lib/matcher/section/short/*.js \
-        --matchers ~/Documents/dcdoc-zone/model/lib/block.js ~/Documents/dcdoc-zone/parse/lib/matcher/block/short2.js ~/Documents/dcdoc-zone/parse/lib/matcher/section/line/*.js \
+        --blocks ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/short.js ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/test.js \
         --quick-match docs/quick-match.js \
       array-to-tree \
       render-tree \
-        --registry ~/Documents/dcdoc-zone/testbed/tree/byte-size/registry/markdown.js \
-        --type-template block BlockTree \
+        --registry ~/Documents/dcdoc-zone/dcdoc/short-block-tree/index.js \
+        --type-template block-short BlockTree \
         --var baseLevel 0 \
       insert-into-template \
         --template docs/readme.template \
