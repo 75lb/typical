@@ -5,7 +5,7 @@ dcdoc io-read \
       replace \
       dcdoc-parse \
         --blocks ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/short.js ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/test.js \
-        --quick-match docs/quick-match.js \
+        --quick-match ~/Documents/dcdoc-zone/dcdoc/parse/lib/quick-match.js \
       --json \
       > docs/template-data.json
 
@@ -14,7 +14,7 @@ dcdoc io-read \
       replace \
       dcdoc-parse \
         --blocks ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/short.js ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/test.js \
-        --quick-match docs/quick-match.js \
+        --quick-match ~/Documents/dcdoc-zone/dcdoc/parse/lib/quick-match.js \
       array-to-tree \
       --json \
       > docs/template-tree.json
@@ -26,7 +26,7 @@ dcdoc io-read \
       replace \
       dcdoc-parse \
         --blocks ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/short.js ~/Documents/dcdoc-zone/dcdoc/parse/lib/block/test.js \
-        --quick-match docs/quick-match.js \
+        --quick-match ~/Documents/dcdoc-zone/dcdoc/parse/lib/quick-match.js \
       array-to-tree \
       render-tree \
         --registry ~/Documents/dcdoc-zone/dcdoc/short-block-tree/index.js \

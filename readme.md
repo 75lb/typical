@@ -75,6 +75,7 @@ test.set('.isNumber(value)', function () {
   a.equal(t.isNumber(undefined), false)
 })
 ```
+
 <a id="api-isFiniteNumber"></a>
 
 ## isFiniteNumber (n) : boolean
@@ -113,6 +114,7 @@ test.set('.isFiniteNumber(value)', function () {
   a.equal(t.isFiniteNumber(undefined), false)
 })
 ```
+
 <a id="api-isPlainObject"></a>
 
 ## isPlainObject (input) : boolean
@@ -158,6 +160,7 @@ test.set('.isPlainObject(value)', function () {
   a.equal(t.isPlainObject(function * () {}), false)
 })
 ```
+
 <a id="api-isArrayLike"></a>
 
 ## isArrayLike (input) : boolean
@@ -211,6 +214,7 @@ test.set('.isArrayLike', function () {
   a.equal(t.isArrayLike({ then: function () {} }), false)
 })
 ```
+
 <a id="api-isObject"></a>
 
 ## isObject (input) : boolean
@@ -255,6 +259,7 @@ test.set('.isObject', function () {
   a.equal(t.isObject(), false)
 })
 ```
+
 <a id="api-isDefined"></a>
 
 ## isDefined (input) : boolean
@@ -289,6 +294,7 @@ test.set('.isDefined(value)', function () {
   a.equal(t.isDefined(undefined), false)
 })
 ```
+
 <a id="api-isUndefined"></a>
 
 ## isUndefined (input) : boolean
@@ -323,6 +329,7 @@ test.set('.isUndefined(value)', function () {
   a.equal(t.isUndefined(null), false)
 })
 ```
+
 <a id="api-isNull"></a>
 
 ## isNull (input) : boolean
@@ -357,6 +364,7 @@ test.set('.isNull(value)', function () {
   a.equal(t.isNull(undefined), false)
 })
 ```
+
 <a id="api-isDefinedValue"></a>
 
 ## isDefinedValue (input) : boolean
@@ -397,6 +405,7 @@ test.set('.isDefinedValue(value)', function () {
   a.equal(t.isDefinedValue(undefined), false)
 })
 ```
+
 <a id="api-isClass"></a>
 
 ## isClass (input) : boolean
@@ -445,6 +454,7 @@ test.set('.isClass(value)', function () {
   a.equal(t.isClass(broken), false)
 })
 ```
+
 <a id="api-isPrimitive"></a>
 
 ## isPrimitive (input) : boolean
@@ -496,6 +506,7 @@ test.set('.isPrimitive(value)', function () {
   a.equal(t.isPrimitive(Date), false)
 })
 ```
+
 <a id="api-isPromise"></a>
 
 ## isPromise (input) : boolean
@@ -544,6 +555,7 @@ test.set('.isPromise', function () {
   a.equal(t.isPromise(), false)
 })
 ```
+
 <a id="api-isIterable"></a>
 
 ## isIterable (input) : boolean
@@ -599,6 +611,7 @@ test.set('.isIterable', function () {
   a.equal(t.isIterable({ then: function () {} }), false)
 })
 ```
+
 <a id="api-isString"></a>
 
 ## isString (input) : boolean
@@ -630,6 +643,7 @@ test.set('.isString', function () {
   a.equal(t.isString(1), false)
 })
 ```
+
 <a id="api-isFunction"></a>
 
 ## isFunction (input) : boolean
@@ -662,6 +676,7 @@ test.set('.isFunction', function () {
   a.equal(t.isFunction(() => {}), true)
 })
 ```
+
 <a id="api-isAsyncFunction"></a>
 
 ## isAsyncFunction (input) : boolean
